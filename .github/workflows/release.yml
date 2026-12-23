@@ -294,7 +294,7 @@ jobs:
       # convenience view of it via linked PRs).
       - name: Create git tag + GitHub Release
         if: steps.check-publish.outputs.published == 'true'
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           tag_name: v${{ steps.check-publish.outputs.version }}
           generate_release_notes: true
